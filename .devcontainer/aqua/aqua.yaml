@@ -7,6 +7,6 @@ registries:
 
 packages:
   - name: starship/starship@v1.28.0
-  - name: junegunn/fzf@v0.75.0
-  - name: pnpm/pnpm@v10.34.9
-  - name: astral-sh/uv@0.13.13
+  - name: junegunn/fzf@v0.76.0
+  - name: pnpm/pnpm@v10.34.10
+  - name: astral-sh/uv@0.13.15
